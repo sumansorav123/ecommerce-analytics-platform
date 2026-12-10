@@ -1,0 +1,32 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing and cache
+.pytest_cache/
+.vscode/
+
+# Data files - keep datasets locally
+data/raw/*
+data/processed/*
+data/analytics/*
+
+# Preserve data folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/analytics/.gitkeep
+
+# Generated files
+*.log
+.DS_Store
